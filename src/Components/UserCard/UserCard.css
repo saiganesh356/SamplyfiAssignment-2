@@ -1,0 +1,74 @@
+
+
+.user-card {
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  box-shadow: 0 6px 14px rgba(16, 24, 40, 0.06);
+  
+}
+
+.user-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(16, 24, 40, 0.12);
+}
+
+.user-card-cover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 170px;
+  background: #fafafa;
+  padding-top: 12px;
+  text-align: center;
+}
+
+.user-avatar {
+  height: 120px;
+  width: 120px;
+  object-fit: cover;
+  border-radius: 999px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(16, 24, 40, 0.06);
+}
+
+.user-name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0b5480;
+  margin-bottom: 6px;
+}
+
+.user-details {
+  margin-top: 10px;
+  color: rgba(0,0,0,0.75);
+  line-height: 1.45;
+  font-size: 0.95rem;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.detail-row.small {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: rgba(0,0,0,0.6);
+}
+
+.detail-icon {
+  color: rgba(0,0,0,0.45);
+  font-size: 16px;
+}
+
+.detail-text {
+  color: rgba(0,0,0,0.85);
+  text-decoration: none;
+}
+
+.detail-text:hover {
+  text-decoration: underline;
+}
